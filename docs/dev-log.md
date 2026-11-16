@@ -4,3 +4,6 @@ Initial setup:
 -Verified mypy.
 
 Next task: define benchmark and agent contracts.
+
+Created the benchmark class passed the inital test
+Next task :agent interference.
