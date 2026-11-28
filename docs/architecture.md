@@ -30,3 +30,7 @@ configuration.
 If an input has no configured response, `run` raises `KeyError`.
 The runner will later record this as an execution error rather than
 an incorrect answer.
+
+Exact MAtch
+exact_match(actual: str, expected: str) -> bool
+compares strings without normalization. Case and whitespace differences fail; identical strings, including two empty strings, pass. Evaluation is separate from agent execution.

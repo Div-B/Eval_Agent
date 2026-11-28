@@ -28,3 +28,13 @@ Verification
 
 Next task
 - Implement an exact-match evaluator.
+
+Exact Match evaluator
+ Implemented
+ exact_match(actual: str, expected: str)-> bool
+ - added test cases for whitespace empty, string, case difference
+ Verification
+- pytest passed.
+- mypy passed for src and tests.
+
+Next Task :designing runner results.
