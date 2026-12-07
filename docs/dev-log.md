@@ -38,3 +38,29 @@ Exact Match evaluator
 - mypy passed for src and tests.
 
 Next Task :designing runner results.
+Differentiate between an incorrect answer and an execution error
+| Status | Meaning | Actual output |
+|---|---|---|
+| `passed` | Agent returned the expected answer | Available |
+| `failed` | Agent returned an incorrect answer | Available |
+| `error` | Agent raised an exception | Unavailable |
+
+Result and model runner
+Implemented
+- Added CaseResult for passed, failed, and error outcomes.
+- Added run_case to execute and evaluate one benchmark case.
+- Added run_benchmark to execute a dataset sequentially.
+- Added agent exception handling that preserves error details.
+Verification
+- pytest passed.
+- mypy passed for src and tests.
+- Tests cover correct and incorrect answers, agent exceptions, empty datasets, result ordering, and continuation after an error.
+
+### Notes
+ An incorrect answer differs from an execution error.
+- Exception handling should surround only the operation whose
+  failures it is intended to handle.
+- Type annotations describe types; [] creates an empty list.
+- Dataset execution can reuse single-case execution logic.
+
+Next task add JSON reporting with outcome counts and example workflow
